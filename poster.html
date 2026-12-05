@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NexOps Cloud poster</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1080px;height:1350px;overflow:hidden;font-family:"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#f3f5ff;
+    background:#060914;position:relative}
+  .blob{position:absolute;border-radius:50%;filter:blur(110px)}
+  .b1{width:640px;height:640px;background:#ff7a2f;opacity:.55;top:-260px;right:-220px}
+  .b2{width:620px;height:620px;background:#4f7cff;opacity:.45;bottom:-260px;left:-240px}
+  .b3{width:420px;height:420px;background:#22d3ee;opacity:.18;top:520px;left:420px}
+  .grid{position:absolute;inset:0;opacity:.45;
+    background-image:linear-gradient(rgba(120,140,220,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(120,140,220,.18) 1px,transparent 1px);
+    background-size:60px 60px;mask-image:radial-gradient(ellipse at 50% 35%,#000 10%,transparent 80%)}
+  .in{position:relative;padding:64px 72px}
+  .top{display:flex;justify-content:space-between;align-items:center}
+  .logo{display:flex;align-items:center;gap:16px;font-weight:800;font-size:34px}
+  .mark{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#ff7a2f,#4f7cff);box-shadow:0 8px 30px rgba(255,122,47,.4)}
+  .mark svg{width:34px;height:34px}
+  .logo em{font-style:normal;color:#ffa04a}
+  .badge{font-size:20px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:12px 22px;border-radius:999px;background:#ff7a2f;color:#fff}
+  h1{margin-top:44px;font-size:80px;line-height:.98;font-weight:900;letter-spacing:-.04em}
+  .g{background:linear-gradient(90deg,#ff6a1f,#ffb347);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{margin-top:22px;font-size:28px;line-height:1.4;color:#aab3d6;max-width:900px}
+  .lead b{color:#fff}.lead .br{color:#ffa04a;font-weight:800}
+  .date{display:inline-flex;align-items:center;gap:18px;margin-top:26px;padding:14px 26px;border-radius:20px;background:rgba(18,24,48,.8);border:1px solid rgba(255,122,47,.45)}
+  .date b{font-size:36px;color:#ffb347;font-weight:900}
+  .date span{font-size:20px;color:#aab3d6;line-height:1.2;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+  .people{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:32px}
+  .p{display:flex;align-items:center;gap:22px;padding:22px;border-radius:26px;background:rgba(18,24,48,.82);border:1px solid rgba(120,140,220,.25)}
+  .ph{position:relative;flex:none;width:120px;height:120px}
+  .ring{width:100%;height:100%;border-radius:50%;padding:5px;background:conic-gradient(#ff7a2f,#ffb347,#22d3ee,#4f7cff,#ff7a2f)}
+  .ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid #0b1020}
+  .xp{position:absolute;right:-8px;bottom:-2px;font-size:17px;font-weight:900;color:#0b1020;background:linear-gradient(135deg,#ffb347,#ff7a2f);padding:6px 12px;border-radius:999px;border:4px solid #0b1020}
+  .p h3{font-size:30px;font-weight:800}
+  .p .r{margin-top:6px;font-size:17px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#ffa04a}
+  .p p{margin-top:6px;font-size:19px;color:#aab3d6}.p p b{color:#fff}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .t{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:12px;background:rgba(18,24,48,.85);border:1px solid rgba(120,140,220,.25);font-size:18px;font-weight:700}
+  .t i{width:32px;height:32px;border-radius:10px;background:#fff;display:grid;place-items:center;padding:5px}
+  .t i img,.t i svg{width:100%;height:100%}
+  .foot{position:absolute;left:72px;right:72px;bottom:56px;display:flex;align-items:center;justify-content:space-between;gap:30px;
+    padding:20px 26px 20px 34px;border-radius:28px;background:linear-gradient(135deg,rgba(255,122,47,.22),rgba(79,124,255,.22));border:1px solid rgba(255,255,255,.12)}
+  .apply{font-size:46px;font-weight:900;letter-spacing:-.02em}
+  .apply small{display:block;margin-top:6px;font-size:22px;font-weight:600;color:#c9d0ee;letter-spacing:0}
+  .apply small b{color:#25d366}
+  .qr{display:flex;align-items:center;gap:16px}
+  .qr img{width:150px;height:150px;border-radius:16px;background:#fff;padding:8px}
+  .qr span{font-size:18px;color:#c9d0ee;text-align:right;line-height:1.35;font-weight:600}
+</style>
+</head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid"></div>
+  <div class="in">
+    <div class="top">
+      <div class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12.5 3.5 3.5 0 0 0 6 19h11.5Z"/><path d="m10 13 2 2 3-4"/></svg></span>NexOps <em>Cloud</em></div>
+      <span class="badge">Admissions Open</span>
+    </div>
+
+    <h1>Become a <span class="g">DevOps, SRE</span><br>&amp; <span class="g">Cloud</span> Engineer</h1>
+    <p class="lead">Learn the <b>most in-demand skills of 2027</b> from <span class="br">NexOps Cloud</span> and become a <b>Cloud &amp; DevOps Engineer in 2027</b>.</p>
+    <div class="date"><b>1 January 2027</b><span>Batch<br>starts</span></div>
+
+    <div class="people">
+      <div class="p">
+        <div class="ph"><div class="ring"><img src="img/member1.jpg" alt=""></div><span class="xp">1 YR</span></div>
+        <div><h3>Salman Khan</h3><div class="r">DevOps &amp; SRE</div><p><b>1 year</b> experience in DevOps &amp; SRE</p></div>
+      </div>
+      <div class="p">
+        <div class="ph"><div class="ring"><img src="img/member2.jpg" alt=""></div><span class="xp">2 YRS</span></div>
+        <div><h3>Noor Elahi</h3><div class="r">Cloud &amp; DevOps</div><p><b>~2 years</b> experience in Cloud &amp; DevOps</p></div>
+      </div>
+    </div>
+
+    <div class="tools">
+      <span class="t"><i><img src="img/icons/linux-original.svg" alt=""></i>Linux</span>
+      <span class="t"><i><img src="img/icons/git-original.svg" alt=""></i>Git</span>
+      <span class="t"><i><img src="img/icons/github-original.svg" alt=""></i>GitHub</span>
+      <span class="t"><i><img src="img/icons/bash-original.svg" alt=""></i>Bash Scripting</span>
+      <span class="t"><i><img src="img/icons/githubactions-original.svg" alt=""></i>GitHub Actions</span>
+      <span class="t"><i><img src="img/icons/jenkins-original.svg" alt=""></i>Jenkins</span>
+      <span class="t"><i><img src="img/icons/docker-original.svg" alt=""></i>Docker</span>
+      <span class="t"><i><img src="img/icons/kubernetes-original.svg" alt=""></i>Kubernetes</span>
+      <span class="t"><i><img src="img/icons/ansible-original.svg" alt=""></i>Ansible</span>
+      <span class="t"><i><img src="img/icons/prometheus-original.svg" alt=""></i>Prometheus</span>
+      <span class="t"><i><img src="img/icons/grafana-original.svg" alt=""></i>Grafana</span>
+      <span class="t"><i><svg viewBox="0 0 24 24" fill="none" stroke="#e04e12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><rect x="9" y="10.5" width="6" height="5" rx="1"/><path d="M10.5 10.5V9a1.5 1.5 0 0 1 3 0v1.5"/></svg></i>DevSecOps</span>
+      <span class="t"><i><svg viewBox="0 0 24 24" fill="none" stroke="#4f7cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12.5 3.5 3.5 0 0 0 6 19h11.5Z"/></svg></i>Cloud</span>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="apply">Apply Now<small>Scan the QR to join our <b>WhatsApp group</b></small></div>
+    <div class="qr"><img src="img/qr.png" alt="WhatsApp group QR"></div>
+  </div>
+</body>
+</html>

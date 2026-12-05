@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexOps Cloud | Become a Cloud &amp; DevOps Engineer in 2027</title>
+<meta name="description" content="Learn the most in-demand skills of 2027 from NexOps Cloud and become a Cloud & DevOps Engineer in 2027. Batch starts 1 January 2027.">
+<meta property="og:title" content="NexOps Cloud | DevOps · SRE · Cloud Engineer Batch 2027">
+<meta property="og:description" content="Learn the most in-demand skills of 2027 from NexOps Cloud. Batch starts 1 January 2027. Tap Apply to join.">
+<meta property="og:image" content="img/banner.png">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#060914; --panel:rgba(18,24,48,.72); --line:rgba(120,140,220,.18);
+    --text:#f3f5ff; --muted:#9aa4c7; --o1:#ff7a2f; --o2:#ffb347; --b1:#4f7cff; --c1:#22d3ee; --wa:#25d366;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.5}
+
+  /* ---------- animated background ---------- */
+  .bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+  .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 18s ease-in-out infinite}
+  .blob.b1{width:520px;height:520px;background:var(--o1);top:-160px;right:-120px}
+  .blob.b2{width:560px;height:560px;background:var(--b1);bottom:-220px;left:-180px;animation-delay:-6s}
+  .blob.b3{width:360px;height:360px;background:var(--c1);top:40%;left:45%;opacity:.25;animation-delay:-12s}
+  @keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,-30px) scale(1.08)}66%{transform:translate(-30px,40px) scale(.95)}}
+  .grid{position:absolute;inset:0;opacity:.5;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 75%)}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* ---------- nav ---------- */
+  nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px;letter-spacing:-.01em;text-decoration:none;color:var(--text)}
+  .logo .mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--o1),var(--b1));box-shadow:0 6px 24px rgba(255,122,47,.35)}
+  .logo .mark svg{width:24px;height:24px}
+  .logo em{font-style:normal;background:linear-gradient(90deg,var(--o1),var(--o2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .navcta{font-size:14px;font-weight:700;color:var(--text);text-decoration:none;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(10px)}
+  .navcta:hover{border-color:var(--o1)}
+
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:40px 0 64px}
+  .badge{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:8px 16px 8px 10px;border-radius:999px;background:rgba(255,122,47,.12);border:1px solid rgba(255,122,47,.4);color:var(--o2)}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--o1);box-shadow:0 0 0 0 rgba(255,122,47,.7);animation:ping 1.6s infinite}
+  @keyframes ping{70%{box-shadow:0 0 0 10px rgba(255,122,47,0)}100%{box-shadow:0 0 0 0 rgba(255,122,47,0)}}
+  h1{margin-top:22px;font-size:clamp(40px,6vw,72px);line-height:1.02;font-weight:900;letter-spacing:-.035em}
+  .grad{background:linear-gradient(90deg,#ff6a1f,#ffb347 50%,#ff6a1f);-webkit-background-clip:text;background-clip:text;color:transparent;
+    background-size:200% auto;animation:shine 6s linear infinite}
+  @keyframes shine{to{background-position:200% center}}
+  .lead{margin-top:22px;font-size:clamp(18px,2.1vw,22px);color:var(--muted);max-width:600px}
+  .lead b{color:var(--text)}
+  .lead .brand{color:var(--o2);font-weight:800}
+
+  .count{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+  .cbox{min-width:84px;text-align:center;padding:14px 10px;border-radius:16px;background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(10px)}
+  .cbox b{display:block;font-size:32px;font-weight:800;font-variant-numeric:tabular-nums}
+  .cbox span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .starts{margin-top:12px;font-size:15px;color:var(--muted)}
+  .starts b{color:var(--o2)}
+
+  .cta{display:flex;align-items:center;gap:18px;margin-top:32px;flex-wrap:wrap}
+  .btn{position:relative;display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:800;font-size:20px;
+    padding:20px 34px;border-radius:16px;background:linear-gradient(135deg,var(--o1),#e04e12);
+    box-shadow:0 12px 40px rgba(255,122,47,.45);transition:transform .15s}
+  .btn::after{content:"";position:absolute;inset:-4px;border-radius:20px;border:2px solid var(--o1);opacity:0;animation:ring 2.2s infinite}
+  @keyframes ring{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.15)}}
+  .btn:hover{transform:translateY(-3px) scale(1.02)}
+  .btn svg{width:26px;height:26px}
+  .wa{font-size:14px;color:var(--muted)}
+  .wa b{color:var(--wa)}
+
+  /* ---------- mentors ---------- */
+  .mentors{display:flex;flex-direction:column;gap:22px}
+  .mcard{position:relative;display:flex;align-items:center;gap:22px;padding:22px;border-radius:24px;background:var(--panel);
+    border:1px solid var(--line);backdrop-filter:blur(14px);transition:transform .25s}
+  .mcard:hover{transform:translateY(-4px)}
+  .mcard::before{content:"";position:absolute;inset:-1px;border-radius:24px;padding:1px;
+    background:linear-gradient(135deg,rgba(255,122,47,.8),transparent 40%,transparent 60%,rgba(79,124,255,.8));
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+  .phw{position:relative;flex:none;width:128px;height:128px}
+  .ph{width:100%;height:100%;border-radius:50%;padding:4px;
+    background:conic-gradient(from 0deg,var(--o1),var(--o2),var(--c1),var(--b1),var(--o1));animation:spin 8s linear infinite}
+  .ph img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid #0b1020;animation:spin 8s linear infinite reverse}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .xp{position:absolute;right:-6px;bottom:-4px;font-size:13px;font-weight:900;color:#0b1020;background:linear-gradient(135deg,var(--o2),var(--o1));
+    padding:5px 10px;border-radius:999px;border:3px solid #0b1020;white-space:nowrap}
+  .mcard h3{font-size:24px;font-weight:800;letter-spacing:-.01em}
+  .role{display:inline-block;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--o2)}
+  .mcard p{margin-top:6px;color:var(--muted);font-size:15px}
+  .mcard p b{color:var(--text)}
+
+  /* ---------- tools ---------- */
+  section.tools{padding:24px 0 72px}
+  .stitle{text-align:center}
+  .stitle small{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--o2)}
+  .stitle h2{margin-top:8px;font-size:clamp(28px,3.6vw,42px);font-weight:900;letter-spacing:-.02em}
+  .tgrid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:36px}
+  .tool{width:calc((100% - 96px)/7);min-width:140px;display:flex;flex-direction:column;align-items:center;gap:12px;padding:22px 12px;border-radius:20px;background:var(--panel);
+    border:1px solid var(--line);backdrop-filter:blur(10px);transition:transform .2s,border-color .2s,box-shadow .2s;text-align:center}
+  .tool:hover{transform:translateY(-6px);border-color:rgba(255,122,47,.6);box-shadow:0 14px 34px rgba(255,122,47,.18)}
+  .ico{width:64px;height:64px;border-radius:16px;background:#fff;display:grid;place-items:center;padding:10px}
+  .ico img,.ico svg{width:100%;height:100%}
+  .ico.multi{display:flex;gap:2px;padding:8px}
+  .ico.multi img{width:33%}
+  .tool span{font-weight:700;font-size:15px}
+
+  /* ---------- bottom cta ---------- */
+  .final{margin:0 0 64px;padding:44px;border-radius:28px;text-align:center;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,rgba(255,122,47,.18),rgba(79,124,255,.18));border:1px solid var(--line)}
+  .final h2{font-size:clamp(26px,3.4vw,40px);font-weight:900;letter-spacing:-.02em}
+  .final p{color:var(--muted);margin:10px auto 26px;max-width:560px;font-size:17px}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding-bottom:36px}
+
+  /* reveal on load */
+  .rv{opacity:0;transform:translateY(24px);animation:rv .8s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rv{to{opacity:1;transform:none}}
+  .d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}.d5{animation-delay:.6s}
+
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;gap:36px;padding-top:16px}
+    .phw{width:100px;height:100px}
+    .count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .cbox{min-width:0;padding:12px 4px}
+    .cbox b{font-size:26px}
+    .cbox span{font-size:10px}
+    .tool{width:calc(50% - 8px);min-width:0}
+    .mcard{gap:18px;padding:18px}
+    .mcard h3{font-size:20px}
+    .btn{width:100%;justify-content:center}
+    .navcta{display:none}
+    .final{padding:30px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+  <div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid"></div></div>
+
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12.5 3.5 3.5 0 0 0 6 19h11.5Z"/><path d="m10 13 2 2 3-4"/></svg></span>
+        <span>NexOps <em>Cloud</em></span>
+      </a>
+      <a class="navcta" href="https://chat.whatsapp.com/JKuqDquvxYyJXh0Qt7fcdh" target="_blank" rel="noopener">Join WhatsApp Group →</a>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <span class="badge rv"><span class="dot"></span>Admissions Open · Batch 2027</span>
+        <h1 class="rv d1">Become a <span class="grad">DevOps, SRE</span> &amp; <span class="grad">Cloud</span> Engineer</h1>
+        <p class="lead rv d2">Learn the <b>most in-demand skills of 2027</b> from <span class="brand">NexOps Cloud</span> and become a <b>Cloud &amp; DevOps Engineer in 2027</b>.</p>
+
+        <div class="count rv d3" id="count">
+          <div class="cbox"><b id="cd">--</b><span>Days</span></div>
+          <div class="cbox"><b id="ch">--</b><span>Hours</span></div>
+          <div class="cbox"><b id="cm">--</b><span>Mins</span></div>
+          <div class="cbox"><b id="cs">--</b><span>Secs</span></div>
+        </div>
+        <p class="starts rv d3">Batch starts <b>1 January 2027</b></p>
+
+        <div class="cta rv d4">
+          <a class="btn" href="https://chat.whatsapp.com/JKuqDquvxYyJXh0Qt7fcdh" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Apply Now
+          </a>
+          <span class="wa">Tap to join our <b>WhatsApp group</b> directly</span>
+        </div>
+      </div>
+
+      <div class="mentors">
+        <div class="mcard rv d3">
+          <div class="phw"><div class="ph"><img src="img/member1.jpg" alt="Salman Khan"></div><span class="xp">1 YR</span></div>
+          <div>
+            <h3>Salman Khan</h3>
+            <span class="role">DevOps &amp; SRE</span>
+            <p><b>1 year</b> experience in DevOps &amp; SRE</p>
+          </div>
+        </div>
+        <div class="mcard rv d5">
+          <div class="phw"><div class="ph"><img src="img/member2.jpg" alt="Noor Elahi"></div><span class="xp">2 YRS</span></div>
+          <div>
+            <h3>Noor Elahi</h3>
+            <span class="role">Cloud &amp; DevOps Engineer</span>
+            <p><b>~2 years</b> experience in Cloud &amp; DevOps</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools">
+      <div class="stitle"><small>What you will learn</small><h2>Tools &amp; skills companies hire for</h2></div>
+      <div class="tgrid">
+        <div class="tool"><div class="ico"><img src="img/icons/linux-original.svg" alt=""></div><span>Linux</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/git-original.svg" alt=""></div><span>Git</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/github-original.svg" alt=""></div><span>GitHub</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/bash-original.svg" alt=""></div><span>Bash Scripting</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/githubactions-original.svg" alt=""></div><span>GitHub Actions</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/jenkins-original.svg" alt=""></div><span>Jenkins</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/docker-original.svg" alt=""></div><span>Docker</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/kubernetes-original.svg" alt=""></div><span>Kubernetes (K8s)</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/ansible-original.svg" alt=""></div><span>Ansible</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/prometheus-original.svg" alt=""></div><span>Prometheus</span></div>
+        <div class="tool"><div class="ico"><img src="img/icons/grafana-original.svg" alt=""></div><span>Grafana</span></div>
+        <div class="tool"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#e04e12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><rect x="9" y="10.5" width="6" height="5" rx="1"/><path d="M10.5 10.5V9a1.5 1.5 0 0 1 3 0v1.5"/></svg></div><span>DevSecOps</span></div>
+        <div class="tool"><div class="ico multi"><img src="img/icons/azure-original.svg" alt=""><img src="img/icons/googlecloud-original.svg" alt=""><svg viewBox="0 0 24 24" fill="none" stroke="#ff9900" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="width:33%"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12.5 3.5 3.5 0 0 0 6 19h11.5Z"/></svg></div><span>Cloud<br><small style="color:var(--muted);font-weight:600">AWS · Azure · GCP</small></span></div>
+      </div>
+    </section>
+
+    <section class="final">
+      <h2>Your <span class="grad">2027</span> career starts here</h2>
+      <p>Seats are limited. Join the NexOps Cloud WhatsApp group to get batch details, schedule and updates.</p>
+      <a class="btn" href="https://chat.whatsapp.com/JKuqDquvxYyJXh0Qt7fcdh" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Apply Now
+      </a>
+    </section>
+
+    <footer>© 2027 NexOps Cloud · DevOps · SRE · Cloud</footer>
+  </div>
+
+<script>
+  // Countdown to 1 January 2027, 00:00 Pakistan time (UTC+5)
+  const target = Date.UTC(2026, 11, 31, 19, 0, 0);
+  const pad = n => String(n).padStart(2, "0");
+  function tick(){
+    let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    if (s === 0){ document.getElementById("count").innerHTML = '<div class="cbox" style="padding:14px 22px"><b>LIVE</b><span>Batch has started</span></div>'; return; }
+    const d = Math.floor(s/86400); s%=86400;
+    const h = Math.floor(s/3600); s%=3600;
+    const m = Math.floor(s/60); s%=60;
+    cd.textContent = d; ch.textContent = pad(h); cm.textContent = pad(m); cs.textContent = pad(s);
+    setTimeout(tick, 1000);
+  }
+  tick();
+</script>
+</body>
+</html>
